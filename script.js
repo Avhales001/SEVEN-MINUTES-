@@ -1,0 +1,1 @@
+document.querySelectorAll('.chapter-list a').forEach(a=>a.addEventListener('click',()=>{}));
